@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+.mizani-root {
+  font-family: "Inter", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 180ms cubic-bezier(0.2, 0, 0, 1), color 180ms ease;
+}
+
+.mizani-mono {
+  font-family: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.mizani-dark {
+  --mz-bg: #0c0d0e;
+  --mz-sidebar: #090a0b;
+  --mz-surface: #121315;
+  --mz-surface-raised: #181a1d;
+  --mz-surface-active: #1f2226;
+  --mz-border: rgba(255, 255, 255, 0.08);
+  --mz-border-strong: rgba(255, 255, 255, 0.14);
+  --mz-ink: #f4f4f5;
+  --mz-ink-secondary: #a1a1aa;
+  --mz-ink-muted: #71717a;
+  --mz-accent: #18a979;
+  --mz-accent-soft: rgba(24, 169, 121, 0.12);
+  --mz-accent-ink: #04130d;
+  --mz-primary-btn: #f4f4f5;
+  --mz-primary-btn-ink: #090a0b;
+  --mz-positive: #34d399;
+  --mz-warning: #d4a054;
+  --mz-warning-soft: rgba(212, 160, 84, 0.12);
+  --mz-negative: #e06c75;
+  --mz-negative-soft: rgba(224, 108, 117, 0.12);
+  --mz-shadow: none;
+  background-color: var(--mz-bg);
+  color: var(--mz-ink);
+}
+
+.mizani-light {
+  --mz-bg: #f8f8f6;
+  --mz-sidebar: #f2f2ef;
+  --mz-surface: #ffffff;
+  --mz-surface-raised: #f4f4f1;
+  --mz-surface-active: #eaeae5;
+  --mz-border: rgba(15, 23, 20, 0.08);
+  --mz-border-strong: rgba(15, 23, 20, 0.15);
+  --mz-ink: #111312;
+  --mz-ink-secondary: #525654;
+  --mz-ink-muted: #787d7a;
+  --mz-accent: #0f7656;
+  --mz-accent-soft: rgba(15, 118, 86, 0.09);
+  --mz-accent-ink: #ffffff;
+  --mz-primary-btn: #111312;
+  --mz-primary-btn-ink: #ffffff;
+  --mz-positive: #0f7656;
+  --mz-warning: #9a691b;
+  --mz-warning-soft: rgba(154, 105, 27, 0.1);
+  --mz-negative: #b43c44;
+  --mz-negative-soft: rgba(180, 60, 68, 0.09);
+  --mz-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  background-color: var(--mz-bg);
+  color: var(--mz-ink);
+}
+
+.mz-panel {
+  background: var(--mz-surface);
+  border: 1px solid var(--mz-border);
+  box-shadow: var(--mz-shadow);
+}
+
+.mz-btn-primary {
+  background: var(--mz-primary-btn);
+  color: var(--mz-primary-btn-ink);
+  font-weight: 500;
+  border-radius: 8px;
+  transition: opacity 150ms ease, transform 120ms ease;
+}
+
+.mz-btn-primary:hover {
+  opacity: 0.9;
+}
+
+.mz-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.mz-btn-secondary {
+  background: var(--mz-surface);
+  color: var(--mz-ink);
+  border: 1px solid var(--mz-border-strong);
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.mz-btn-secondary:hover {
+  background: var(--mz-surface-raised);
+}
+
+.mz-nav-item {
+  height: 34px;
+  border-radius: 8px;
+  color: var(--mz-ink-secondary);
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.mz-nav-item:hover {
+  background: var(--mz-surface-raised);
+  color: var(--mz-ink);
+}
+
+.mz-nav-item-active {
+  background: var(--mz-surface-active);
+  color: var(--mz-ink);
+  border: 1px solid var(--mz-border);
+}
+
+.mz-input {
+  background: var(--mz-surface-raised);
+  border: 1px solid var(--mz-border);
+  color: var(--mz-ink);
+  border-radius: 8px;
+  transition: border-color 140ms ease;
+}
+
+.mz-input:focus {
+  outline: none;
+  border-color: var(--mz-border-strong);
+}
+
+.mz-focus:focus-visible {
+  outline: 2px solid var(--mz-accent);
+  outline-offset: 2px;
+}
+
+/* Rendered matte metallic bank card object (the deliberate visual moment) */
+.mz-card-attijari {
+  background: linear-gradient(145deg, #1b1d1e 0%, #101112 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.mz-card-cih {
+  background: linear-gradient(145deg, #151c24 0%, #0e1217 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.mz-card-bcp {
+  background: linear-gradient(145deg, #141f1b 0%, #0c1310 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@keyframes mz-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mz-enter {
+  animation: mz-enter 200ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mz-enter {
+    animation: none !important;
+  }
+}
